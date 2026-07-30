@@ -1,4 +1,4 @@
-# GADS: Gammatone-based Acoustic Drone Classification System
+# GADS: An Image-Based Gammatone Spectrogram Framework for Robust Acoustic Drone Classification 
 
 This repository contains the implementation of the proposed GADS framework for acoustic drone classification.
 
